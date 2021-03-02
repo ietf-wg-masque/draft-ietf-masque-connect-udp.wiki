@@ -7,9 +7,9 @@
 
 |Feature | code | details  |
 |--------------------|:---:|------------------------|
-| QUIC datagram negotiation | D | Successfully negotiate use of the QUIC datagram |
-| H3 SETTINGS negotiation | S | Successfully negotiate use of the H3 settings for H3 datagrams |
+| QUIC datagram negotiation | D | Negotiates QUIC DATAGRAM support |
+| H3 SETTINGS negotiation | S | Negotiates H3 datagrams in SETTINGS |
 | Valid CONNECT-UDP request | C | Send and receive a CONNECT-UDP request (yielding 200 OK) |
-| Datagram proxying | P | Successfully proxy datagrams over a stream |
-| Datagram before 200 OK | E | Optimistically send datagrams before receiving CONNECT-UDP 200 OK |
-| Stream chunk proxying | SC | Support proxying chunked streams |
+| Datagram proxying | P | Proxies a datagram flow over datagram frames |
+| Datagram before 200 OK | E | Handles early datagrams sent before a 200 OK response |
+| Stream chunk proxying | SC | Proxies over stream chunks |
